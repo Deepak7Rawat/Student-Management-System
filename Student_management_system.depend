@@ -1,0 +1,51 @@
+# depslib dependency file v1.0
+1779627449 source:d:\college works\bca 1st year\semester 2\database\project\student_management_system\main.cpp
+	<iostream>
+	<mysql.h>
+
+1779174937 c:\mysql_connector\include\mysql.h
+	<sys/types.h>
+	<windows.h>
+	<winsock2.h>
+	"mysql_version.h"
+	"mysql_com.h"
+	"mysql_time.h"
+	"my_list.h"
+	"mysql/client_plugin.h"
+	"typelib.h"
+	"my_alloc.h"
+
+1779174938 c:\mysql_connector\include\mysql_version.h
+	<custom_conf.h>
+
+1779174937 c:\mysql_connector\include\mysql_com.h
+	"binary_log_types.h"
+	"my_command.h"
+
+1779174937 c:\mysql_connector\include\binary_log_types.h
+
+1779174937 c:\mysql_connector\include\my_command.h
+
+1779174938 c:\mysql_connector\include\mysql_time.h
+
+1779174937 c:\mysql_connector\include\my_list.h
+
+1779174938 c:\mysql_connector\include\mysql\client_plugin.h
+	<stdarg.h>
+	<stdlib.h>
+	"plugin_auth_common.h"
+
+1779174938 c:\mysql_connector\include\mysql\plugin_auth_common.h
+	<windows.h>
+
+1779174938 c:\mysql_connector\include\typelib.h
+	"my_alloc.h"
+
+1779174937 c:\mysql_connector\include\my_alloc.h
+	"mysql/psi/psi_memory.h"
+
+1779174938 c:\mysql_connector\include\mysql\psi\psi_memory.h
+	"psi_base.h"
+
+1779174938 c:\mysql_connector\include\mysql\psi\psi_base.h
+
